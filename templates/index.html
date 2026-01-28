@@ -1,0 +1,11 @@
+<h2>CMS Content</h2>
+<a href="/add">Add New</a>
+<ul>
+{% for c in contents %}
+  <li>
+    <b>{{ c.title }}</b> - {{ c.author }}
+    <a href="/edit/{{ c.id }}">Edit</a>
+    <a href="/delete/{{ c.id }}">Delete</a>
+  </li>
+{% endfor %}
+</ul>
